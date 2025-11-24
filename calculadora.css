@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+body{
+    min-height: 100vh;
+    background-color:#232323 ;
+    display:grid;
+    place-items: center;
+}
+
+.calculadora{
+    background-color: rgb(6, 84, 121);
+    color: white;
+    width: 350px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: .5rem;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+
+}
+
+.pantalla{
+    grid-column: 1/ 5;
+    background-color: rgb(3, 59, 86);
+    padding: 1.5rem;
+    font-size: 2rem;
+    text-align: right;
+    border-radius: .5rem;
+    margin-bottom: 1.5rem;
+    font-family: monospace;
+    font-weight: bold;
+    overflow-x: auto;
+    white-space: nowrap;
+
+}
+
+.pantalla {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+/* Tamaño del scrollbar */
+.pantalla::-webkit-scrollbar {
+    height: 16px;
+}
+
+/* Fondo general */
+.pantalla::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+}
+
+/* Thumb (la barra que se arrastra) */
+.pantalla::-webkit-scrollbar-thumb {
+    background: #b9b9b9;
+    border-radius: 10px;
+}
+
+/* Flecha izquierda */
+.pantalla::-webkit-scrollbar-button:horizontal:decrement {
+    background: #dcdcdc;
+    border-radius: 3px;
+}
+
+/* Flecha derecha */
+.pantalla::-webkit-scrollbar-button:horizontal:increment {
+    background: #dcdcdc;
+    border-radius: 3px;
+}
+
+/* Hover de flechas */
+.pantalla::-webkit-scrollbar-button:hover {
+    background: #ffffff;
+}
+
+
+
+
+.btn{
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: .5rem;
+    background-color: rgb(3, 48, 71);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}   
+
+.btn:hover{
+    background-color: rgb(8, 119, 170);
+}
+
+
+#igual{
+    grid-column: 4;
+    grid-row: span 2;
+    background-color: #e65766;
+    font-weight: bold;
+    grid-column: 1/ 5;
+}
+
+
+#igual:hover{
+    background-color: #e6394e;
+}
